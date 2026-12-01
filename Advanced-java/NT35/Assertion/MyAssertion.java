@@ -10,13 +10,13 @@ class MyAssertion{
 /*
 disable assertion
 ok
---------------------------
---------------------------
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
 enble assertion
 
 java -ea MyAssertion india
 ok
-
+-------------------------------------------------------------------------------
 java -ea MyAssertion indiaiiiii
 Exception in thread "main" java.lang.AssertionError: error  tu pagal hai
 	at MyAssertion.main(MyAssertion.java:3)
