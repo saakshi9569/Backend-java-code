@@ -1,0 +1,6 @@
+Main-Class: MyFrame
+
+// my.mf is a manifest file.
+// It contains metadata about the JAR file.
+// Main-Class specifies the entry point of the application.
+// MyFrame is the class that contains the main() method.
