@@ -1,6 +1,6 @@
 import java.sql.*;
 
-class TestInsert1
+public class TestInsert1
 {
     public static void main(String ss[])
     {
@@ -18,9 +18,9 @@ class TestInsert1
             while( result.next()){
                 System.out.println(result.getString(1));
                 System.out.println(result.getString(2));
-            }catch(SQLException e){
-                System.out.println(e);
             }
+        }catch(SQLException e){
+            System.out.println(e);
         } catch (Exception i) {
             System.out.println(i);
 
